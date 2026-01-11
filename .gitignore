@@ -1,0 +1,14 @@
+# Next.js
+next_front/node_modules/
+next_front/.next/
+next_front/.env*
+next_front/out/
+
+# Spring Boot
+spring_back/**/build/
+spring_back/**/.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
